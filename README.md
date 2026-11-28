@@ -25,7 +25,7 @@ Default settings (`config.py`): K = 20, π = 10, τ = 0.7, c = 5, RBO persistenc
 - **Recommenders:** MF and VAE (MF is called `MLP` in the code and checkpoint names)
 - **Explainers:** Jaccard, Cosine (similarity-based); LIME, SHAP (post-hoc); ACCENT, SPINRec, LXR (counterfactual)
 
-The paper reports ML-1M with MF. Results for the other datasets and for VAE are produced by the same notebooks.
+The paper reports ML-1M with MF. Results for the other datasets and for VAE are produced by the same notebooks and reported under [Additional results](#additional-results).
 
 ## Repository structure
 
