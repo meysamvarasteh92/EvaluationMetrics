@@ -57,7 +57,7 @@ Tested with Python 3.10.
 1. **Generate explanations.** Open `generate_explanations.ipynb`, set `data_name` and `recommender_name`, and run all cells. This writes `data/<dataset>/<recommender>_<explainer>_expl_dict.pkl` for Jaccard, Cosine, LIME, SHAP, ACCENT and LXR.
    SPINRec explanations are generated with the authors' implementation and saved in the same format: `{user_id: [(history_item, score), ...]}`, most important first, as `data/<dataset>/<recommender>_spinrec_expl_dict.pkl`.
 2. **Compute the metrics.** Run `evaluate_metrics.ipynb` with the same `data_name` and `recommender_name`. For every explainer it writes `results/<dataset>/<recommender>_<explainer>_metrics.pkl`, a dict mapping each metric to its values for K<sub>e</sub> = 1, …, π.
-3. **Tables and figures.** Run `results.ipynb` to build the comparison table (CSV) and the target vs. non-target scatter plot (PDF) in `results/<dataset>/`.
+3. **Tables and figures.** Run `results.ipynb` to build the comparison table (CSV) and the target vs. non-target scatter plot (PDF) in `results/<dataset>/`. The tables we obtained are listed under [Additional results](#additional-results).
 
 ## Additional results
 
